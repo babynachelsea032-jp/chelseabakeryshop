@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Rustic Loaf - Roti artisan segar dengan bahan organik pilihan.">
+    <title>The Rustic Loaf | Kehangatan Roti Segar</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">The Rustic<span>Loaf</span></div>
+            <nav class="nav-links">
+                <a href="#hero">Beranda</a>
+                <a href="#about">Tentang</a>
+                <a href="#pricing">Menu</a>
+                <a href="#portfolio">Galeri</a>
+                <a href="#contact">Kontak</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i data-lucide="search" style="width: 18px; color: var(--primary);"></i>
+                    <input type="text" placeholder="Cari roti...">
+                </div>
+                <div class="cart-icon" id="cartToggle">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <i data-lucide="x" id="closeCart" style="cursor: pointer;"></i>
+        </div>
+        <div class="cart-items">
+            <p style="text-align: center; color: var(--text-muted); margin-top: 50px;">Keranjang Anda masih kosong.</p>
+        </div>
+        <div style="position: absolute; bottom: 40px; left: 40px; right: 40px;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 20px; font-weight: 700;">
+                <span>Total</span>
+                <span>Rp 0</span>
+            </div>
+            <button class="btn" style="width: 100%;">Checkout Sekarang</button>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>Kehangatan Oven di Meja Anda</h1>
+            <p>Dibuat dengan tangan, difermentasi secara alami, dan dipanggang dengan cinta.</p>
+            <a href="#pricing" class="btn" style="margin-top: 20px;">Lihat Menu Hari Ini</a>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Tentang Kami">
+                </div>
+                <div class="about-text">
+                    <div class="section-title" style="text-align: left; margin-bottom: 30px;">
+                        <h2>Kisah Tradisi Kami</h2>
+                    </div>
+                    <p>The Rustic Loaf dimulai dari keinginan untuk mengembalikan rasa roti yang sesungguhnya. Tanpa bahan pengawet, tanpa ragi instan berlebih, hanya air, tepung, dan kesabaran.</p>
+                    <p>Setiap potong roti kami mengandung nutrisi terbaik dari biji-bijian organik lokal yang kami giling sendiri untuk menjaga kesegaran dan cita rasa maksimal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section class="services" style="background: var(--white);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Layanan Eksklusif</h2>
+            </div>
+            <div class="service-grid">
+                <div class="service-card">
+                    <i data-lucide="truck"></i>
+                    <h3>Pengantaran Cepat</h3>
+                    <p>Roti hangat sampai di depan pintu Anda sebelum sarapan pagi.</p>
+                </div>
+                <div class="service-card">
+                    <i data-lucide="users"></i>
+                    <h3>Catering Acara</h3>
+                    <p>Sajian pastry premium untuk pernikahan, rapat, dan acara spesial lainnya.</p>
+                </div>
+                <div class="service-card">
+                    <i data-lucide="chef-hat"></i>
+                    <h3>Workshop Roti</h3>
+                    <p>Belajar seni membuat sourdough langsung dari ahli roti kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harga Barang (Menu) -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2>Menu & Harga</h2>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Sourdough">
+                    <h3>Classic Sourdough</h3>
+                    <p>Roti gandum utuh fermentasi 48 jam.</p>
+                    <div class="price">Rp 45.000</div>
+                    <button class="btn" style="padding: 8px 20px; font-size: 0.8rem;">+ Keranjang</button>
+                </div>
+                <div class="pricing-card">
+                    <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Croissant">
+                    <h3>Butter Croissant</h3>
+                    <p>Mentega Perancis asli dengan 128 lapisan.</p>
+                    <div class="price">Rp 28.000</div>
+                    <button class="btn" style="padding: 8px 20px; font-size: 0.8rem;">+ Keranjang</button>
+                </div>
+                <div class="pricing-card">
+                    <img src="https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Baguette">
+                    <h3>Parisian Baguette</h3>
+                    <p>Kerenyahan kulit luar yang sempurna.</p>
+                    <div class="price">Rp 22.000</div>
+                    <button class="btn" style="padding: 8px 20px; font-size: 0.8rem;">+ Keranjang</button>
+                </div>
+                <div class="pricing-card">
+                    <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Macarons">
+                    <h3>Macaron Set</h3>
+                    <p>Isi 6 varian rasa buah-buahan segar.</p>
+                    <div class="price">Rp 85.000</div>
+                    <button class="btn" style="padding: 8px 20px; font-size: 0.8rem;">+ Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio -->
+    <section class="portfolio" id="portfolio" style="background: var(--white);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galeri Kreasi</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Kue">
+                    <div class="overlay">
+                        <h3>Kue Cokelat Signature</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Donut">
+                    <div class="overlay">
+                        <h3>Donat Artisan</h3>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Fruit Tart">
+                    <div class="overlay">
+                        <h3>Tart Buah Segar</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Kami -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hubungi Kami</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Mari Berbincang</h3>
+                    <p>Kritik, saran, atau pesanan khusus? Kami selalu siap mendengarkan.</p>
+                    <div style="margin-top: 30px;">
+                        <p><i data-lucide="map-pin" style="margin-right: 10px;"></i> Jl. Gandaria No. 8, Jakarta</p>
+                        <p><i data-lucide="phone" style="margin-right: 10px;"></i> +62 812 9000 888</p>
+                        <p><i data-lucide="mail" style="margin-right: 10px;"></i> hello@rusticloaf.id</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="Nama Anda">
+                        <input type="email" placeholder="Email Anda">
+                        <textarea rows="5" placeholder="Pesan Anda"></textarea>
+                        <button class="btn" style="width: 100%;">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="color: white; margin-bottom: 20px;">The Rustic<span>Loaf</span></div>
+                    <p>Menghadirkan kebahagiaan melalui roti berkualitas tinggi sejak 2010.</p>
+                    <div class="social-links">
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                        <a href="#"><i data-lucide="facebook"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3>Navigasi</h3>
+                    <ul style="margin-top: 20px;">
+                        <li><a href="#hero">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#pricing">Menu</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Bantuan</h3>
+                    <ul style="margin-top: 20px;">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p style="text-align: center; font-size: 0.8rem; opacity: 0.6; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+                &copy; 2024 The Rustic Loaf. Dibuat dengan cinta.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Cart Toggle Logic
+        const cartToggle = document.getElementById('cartToggle');
+        const cartSidebar = document.getElementById('cartSidebar');
+        const closeCart = document.getElementById('closeCart');
+
+        cartToggle.addEventListener('click', () => {
+            cartSidebar.classList.add('open');
+        });
+
+        closeCart.addEventListener('click', () => {
+            cartSidebar.classList.remove('open');
+        });
+
+        // Simple search feedback
+        const searchInput = document.querySelector('.search-bar input');
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                alert('Mencari: ' + searchInput.value);
+            }
+        });
+    </script>
+</body>
+</html>
